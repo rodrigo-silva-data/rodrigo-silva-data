@@ -40,8 +40,7 @@ Transformo processos operacionais manuais em sistemas digitais, automatizados e 
 **Produto e web**<br>
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
 
-**Gestão e sistemas**<br>
-![SAP](https://img.shields.io/badge/SAP-0FAAFF?logo=sap&logoColor=white) ![TOTVS](https://img.shields.io/badge/TOTVS-363636?style=flat) ![Pipefy](https://img.shields.io/badge/Pipefy-3B5BDB?style=flat) ![Monday](https://img.shields.io/badge/monday.com-FF3D57) ![Scrum](https://img.shields.io/badge/Scrum-6DB33F?style=flat) ![Lean Six Sigma](https://img.shields.io/badge/Lean%20Six%20Sigma-0B5394?style=flat)
+**Gestão e sistemas:** SAP · TOTVS · Pipefy · monday.com · AUVO · Scrum · Lean Six Sigma · 5S
 
 ### Formação e certificações
 - MBA em Data Science, Inteligência Artificial e Analytics, USP (em andamento)
