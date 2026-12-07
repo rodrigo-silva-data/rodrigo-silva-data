@@ -1,32 +1,45 @@
 # Rodrigo Silva
 
-**Coordenador de Operações · Dados & Automação · AI Product Builder**
-São Paulo, SP · ~9 anos em operações de climatização (HVAC), de técnico a coordenador de três regionais
+**Coordenador de Operações · Inteligência Operacional & Financeira · Automação · AI Product Builder**
+São Paulo, SP · Disponível para remoto e mudança
 
-Construo ferramentas que tiram a operação da planilha solta e do retrabalho: web apps multiusuário, cockpits financeiros, dashboards de manutenção e produtos SaaS com IA. Decisão orientada a indicador, automação primeiro, melhoria incremental.
+Transformo processos operacionais manuais em sistemas digitais, automatizados e orientados por dados. São 9 anos em uma empresa de climatização (HVAC), de técnico em eletrônica a coordenador de operações, construindo as ferramentas que a operação usa para decidir.
 
 ---
 
-### O que eu faço
-- **Operações multi-regional** — coordenação das regionais São Paulo, Minas Gerais e Centro-Oeste (antes: Regional Norte/Fortaleza, Brasília e Rio de Janeiro)
-- **Engenharia de dados aplicada** — Python, Google Apps Script, Google Sheets/Excel avançado, modelagem de indicadores
-- **Produto** — discovery, MVP e entrega de ferramentas internas e SaaS; formação em AI Product Manager e AI Product Builder (Tera)
-- **Controle de custos** — revisão de fechamentos mensais, redução de custo tributário em compras interestaduais
+### Resultados que entreguei
 
-### Stack
-`Python` `Google Apps Script` `Google Sheets` `Excel` `Next.js` `TypeScript` `Supabase` `Vercel` `Mercado Pago` `HTML/CSS/JS` `PowerPoint`
+| Onde | Resultado |
+|---|---|
+| **Brasília** (Supervisor) | **92%** de utilização de equipamentos, **1º lugar no ranking nacional** · **+30%** de performance da equipe · **-20%** de custos fixos · **100%** do plano de preventivas executado |
+| **Fortaleza** (Supervisor) | **-40%** de chamados corretivos · **+80%** de manutenções preventivas · operação de uma rede de 23 lojas estabilizada em ~2 meses |
+| **São Paulo** (Coordenador) | Sistema de controle financeiro criado para 3 regionais e **expandido para toda a operação nacional** |
+| **Rio de Janeiro** (Analista) | Rastreabilidade de equipamentos via **QR Code** e base histórica de chamados para atacar a causa raiz de falhas recorrentes |
 
-### Projetos em destaque
+### Projetos
 
 | Projeto | O que resolve | Stack |
 |---|---|---|
-| [AprovaCV AI](https://github.com/rodrigo-silva-ops/aprovacv-ai) | SaaS de análise de currículo para o mercado brasileiro | Next.js 15 · Supabase · Mercado Pago · Vercel |
-| [NexOps](https://github.com/rodrigo-silva-ops/nexops) | Cálculo de carga térmica em campo para técnicos de HVAC | Case Tera Product Builder |
-| [PMOC Dashboard](https://github.com/rodrigo-silva-ops/pmoc-dashboard) | Gestão de ~148 clientes de manutenção preventiva (PMOC) por equipe | Google Apps Script · Sheets |
-| [Cockpit Financeiro](https://github.com/rodrigo-silva-ops/cockpit-financeiro) | Lançamento, revisão e aprovação de despesas de 3 regionais | Google Apps Script · Sheets |
+| [Cockpit Financeiro](https://github.com/rodrigo-silva-ops/cockpit-financeiro) | Inteligência e controle financeiro das operações, com dashboards atualizados automaticamente a cada nota fiscal lançada. Saiu de 3 regionais para escala nacional | Apps Script · Sheets · JS |
+| [Portal de Plantões](https://github.com/rodrigo-silva-ops/portal-plantoes) | Substituiu grupos de WhatsApp por um portal nacional de plantões com mapa interativo e histórico | Apps Script · Sheets · HTML |
+| [NexOps](https://github.com/rodrigo-silva-ops/nexops) | Cálculo de carga térmica em campo, com relatório de materiais gerado automaticamente | App web · IA aplicada |
+| [PMOC Dashboard](https://github.com/rodrigo-silva-ops/pmoc-dashboard) | Gestão de preventivas de ~148 clientes PMOC por equipe | Apps Script · Sheets |
+| [AprovaCV AI](https://github.com/rodrigo-silva-ops/aprovacv-ai) | SaaS de análise de currículo com IA para o mercado brasileiro | Next.js 15 · Supabase · Mercado Pago · Vercel |
 
-> Projetos de uso interno são apresentados como *case*, com dados fictícios e sem código proprietário.
+> Ferramentas internas são apresentadas como *case*, sem código proprietário nem dados da empresa.
 
-### Formação
-- Processos Gerenciais — Universidade Católica de Brasília
-- AI Product Manager · AI Product Builder — Tera
+### Stack e ferramentas
+- **Linguagens:** `Python` `SQL` `JavaScript` `Google Apps Script` `HTML/CSS`
+- **Dados e BI:** `Excel avançado` `Google Sheets avançado` `Power BI` `Tableau`
+- **Produto e web:** `Next.js` `Supabase` `Vercel` · IA aplicada a negócios
+- **Sistemas:** `SAP` `TOTVS` `Pipefy` `Monday` `AUVO`
+- **Métodos:** `Scrum` `Lean Six Sigma` `5S`
+
+### Formação e certificações
+- MBA em Data Science, Inteligência Artificial e Analytics, USP (em andamento)
+- Tecnólogo em Processos Gerenciais, Universidade Católica de Brasília (2025)
+- Microsoft **PL-300** Power BI Data Analyst · **PCAP** Certified Associate Python Programmer · **CAPM** (PMI)
+- AI Product Manager e AI Product Builder (Tera) · IA Generativa (Databricks)
+
+### Contato
+[LinkedIn](https://www.linkedin.com/in/rodrigosilva-ops)
