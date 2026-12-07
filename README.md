@@ -1,7 +1,7 @@
 <h1 align="center">Rodrigo Silva</h1>
 <p align="center"><b>Coordenador de Operações · Dados, Automação & Produto · AI Product Builder</b><br>São Paulo, SP · Remoto, híbrido ou mudança</p>
 
-<p align="center"><a href="https://www.linkedin.com/in/rodrigosilva-ops"><b>LinkedIn</b></a> · <a href="https://rodrigo-silva-ops.github.io/cockpit-financeiro/"><b>Demo ao vivo do Cockpit Financeiro</b></a> · <a href="https://github.com/rodrigo-silva-ops/analise-custos-operacionais"><b>Projeto de dados (Python + SQL)</b></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/rodrigosilva-ops"><b>LinkedIn</b></a> · <a href="https://rodrigo-silva-data.github.io/cockpit-financeiro/"><b>Demo ao vivo do Cockpit Financeiro</b></a> · <a href="https://github.com/rodrigo-silva-data/analise-custos-operacionais"><b>Projeto de dados (Python + SQL)</b></a></p>
 
 Transformo processos operacionais manuais em sistemas digitais, automatizados e orientados por dados. São 9 anos em uma empresa de climatização (HVAC), de técnico em eletrônica a coordenador de operações de 3 regionais, construindo as ferramentas que a operação usa para decidir.
 
@@ -20,12 +20,12 @@ Transformo processos operacionais manuais em sistemas digitais, automatizados e 
 
 | Projeto | O que resolve | Stack |
 |---|---|---|
-| [**Análise de Custos Operacionais**](https://github.com/rodrigo-silva-ops/analise-custos-operacionais) | Pipeline de dados ponta a ponta: ETL, modelo estrela, KPIs em SQL, testes e CI com relatório gerado automaticamente | Python · pandas · DuckDB · SQL · pytest · GitHub Actions |
-| [**Cockpit Financeiro**](https://github.com/rodrigo-silva-ops/cockpit-financeiro) · [demo](https://rodrigo-silva-ops.github.io/cockpit-financeiro/) | Inteligência e controle financeiro das operações, com dashboards atualizados automaticamente a cada nota fiscal lançada. Saiu de 3 regionais para escala nacional | Apps Script · Sheets · JS |
-| [**Portal de Plantões**](https://github.com/rodrigo-silva-ops/portal-plantoes) | Substituiu grupos de WhatsApp por um portal nacional de plantões com mapa interativo e histórico | Apps Script · Sheets · HTML |
-| [**NexOps**](https://github.com/rodrigo-silva-ops/nexops) · [vídeo](https://www.linkedin.com/feed/update/urn:li:activity:7493427761240481792/) | Cálculo de carga térmica em campo, com relatório de materiais gerado automaticamente | App web · IA aplicada |
-| [**PMOC Dashboard**](https://github.com/rodrigo-silva-ops/pmoc-dashboard) | Gestão de preventivas de ~148 clientes PMOC por equipe | Apps Script · Sheets |
-| [**AprovaCV AI**](https://github.com/rodrigo-silva-ops/aprovacv-ai) · [vídeo](https://www.linkedin.com/feed/update/urn:li:activity:7460779302540824577/) | SaaS com IA que analisa e formata currículos para ATS (PDF/DOCX, Pix) | Next.js 15 · Supabase · Mercado Pago · Vercel |
+| [**Análise de Custos Operacionais**](https://github.com/rodrigo-silva-data/analise-custos-operacionais) | Pipeline de dados ponta a ponta: ETL, modelo estrela, KPIs em SQL, testes e CI com relatório gerado automaticamente | Python · pandas · DuckDB · SQL · pytest · GitHub Actions |
+| [**Cockpit Financeiro**](https://github.com/rodrigo-silva-data/cockpit-financeiro) · [demo](https://rodrigo-silva-data.github.io/cockpit-financeiro/) | Inteligência e controle financeiro das operações, com dashboards atualizados automaticamente a cada nota fiscal lançada. Saiu de 3 regionais para escala nacional | Apps Script · Sheets · JS |
+| [**Portal de Plantões**](https://github.com/rodrigo-silva-data/portal-plantoes) | Substituiu grupos de WhatsApp por um portal nacional de plantões com mapa interativo e histórico | Apps Script · Sheets · HTML |
+| [**NexOps**](https://github.com/rodrigo-silva-data/nexops) · [vídeo](https://www.linkedin.com/feed/update/urn:li:activity:7493427761240481792/) | Cálculo de carga térmica em campo, com relatório de materiais gerado automaticamente | App web · IA aplicada |
+| [**PMOC Dashboard**](https://github.com/rodrigo-silva-data/pmoc-dashboard) | Gestão de preventivas de ~148 clientes PMOC por equipe | Apps Script · Sheets |
+| [**AprovaCV AI**](https://github.com/rodrigo-silva-data/aprovacv-ai) · [vídeo](https://www.linkedin.com/feed/update/urn:li:activity:7460779302540824577/) | SaaS com IA que analisa e formata currículos para ATS (PDF/DOCX, Pix) | Next.js 15 · Supabase · Mercado Pago · Vercel |
 
 > Ferramentas internas são apresentadas como *case*, sem código proprietário nem dados da empresa.
 
