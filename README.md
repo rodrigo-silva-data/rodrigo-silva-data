@@ -1,6 +1,7 @@
 # Rodrigo Silva
 
 **Coordenador de Operações · Inteligência Operacional & Financeira · Automação · AI Product Builder**
+
 São Paulo, SP · Disponível para remoto e mudança
 
 Transformo processos operacionais manuais em sistemas digitais, automatizados e orientados por dados. São 9 anos em uma empresa de climatização (HVAC), de técnico em eletrônica a coordenador de operações, construindo as ferramentas que a operação usa para decidir.
